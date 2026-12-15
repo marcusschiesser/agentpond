@@ -112,7 +112,9 @@ const usageSchema = z
 		}
 		return value;
 	})
-	.pipe(usageValueSchema);
+	.pipe(usageValueSchema)
+	// Keep absent usage as null without materializing an empty usage object.
+	.prefault(null);
 
 const usageDetailsSchema = numericRecordSchema((entry) => {
 	if (typeof entry === "number" && Number.isInteger(entry) && entry >= 0) {

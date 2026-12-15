@@ -36,15 +36,18 @@ jobs:
           cache: pnpm
 
       - name: Install dependencies
+        id: install
         run: pnpm install --frozen-lockfile
 
       - name: Audit production dependencies
         run: pnpm audit --prod --audit-level high
 
       - name: Audit dev dependencies
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: pnpm audit --dev --audit-level critical
 
       - name: Verify package registry signatures
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: pnpm audit signatures
 
   dependency-review:
