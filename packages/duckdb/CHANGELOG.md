@@ -1,5 +1,12 @@
 # @agentpond/duckdb
 
+## 0.3.15
+
+### Patch Changes
+
+- Updated dependencies [212ba12]
+  - @agentpond/core@0.8.3
+
 ## 0.3.14
 
 ### Patch Changes

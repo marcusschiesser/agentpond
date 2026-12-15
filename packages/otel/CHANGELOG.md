@@ -1,5 +1,12 @@
 # @agentpond/otel
 
+## 0.1.9
+
+### Patch Changes
+
+- Updated dependencies [212ba12]
+  - @agentpond/core@0.8.3
+
 ## 0.1.8
 
 ### Patch Changes

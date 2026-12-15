@@ -1,5 +1,16 @@
 # @agentpond/perf
 
+## 0.1.19
+
+### Patch Changes
+
+- Updated dependencies [212ba12]
+  - @agentpond/core@0.8.3
+  - @agentpond/duckdb@0.3.15
+  - @agentpond/fastify-ingest@0.3.14
+  - @agentpond/files-sdk@0.4.1
+  - @agentpond/ingest@0.3.13
+
 ## 0.1.18
 
 ### Patch Changes
