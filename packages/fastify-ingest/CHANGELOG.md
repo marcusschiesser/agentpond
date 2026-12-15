@@ -1,5 +1,13 @@
 # @agentpond/fastify-ingest
 
+## 0.3.14
+
+### Patch Changes
+
+- Updated dependencies [212ba12]
+  - @agentpond/core@0.8.3
+  - @agentpond/ingest@0.3.13
+
 ## 0.3.13
 
 ### Patch Changes

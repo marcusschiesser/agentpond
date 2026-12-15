@@ -1,6 +1,6 @@
 {
 	"name": "agentpond",
-	"version": "0.11.3",
+	"version": "0.11.4",
 	"description": "Agent-native CLI for local Langfuse-compatible trace analytics",
 	"license": "MIT",
 	"type": "module",

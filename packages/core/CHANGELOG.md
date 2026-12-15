@@ -1,5 +1,13 @@
 # @agentpond/core
 
+## 0.8.3
+
+### Patch Changes
+
+- 212ba12: Update vulnerable dependencies in the workspace used to build the CLI and ingestion service, and refresh certificate bundles in the Python examples.
+
+  Preserve the existing ingestion payload for missing usage when parsing with the updated Zod version.
+
 ## 0.8.2
 
 ### Patch Changes

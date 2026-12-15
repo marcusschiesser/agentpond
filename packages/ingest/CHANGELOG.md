@@ -1,5 +1,12 @@
 # @agentpond/ingest
 
+## 0.3.13
+
+### Patch Changes
+
+- Updated dependencies [212ba12]
+  - @agentpond/core@0.8.3
+
 ## 0.3.12
 
 ### Patch Changes

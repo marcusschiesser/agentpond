@@ -1,5 +1,13 @@
 # @agentpond/files-sdk
 
+## 0.4.1
+
+### Patch Changes
+
+- Updated dependencies [212ba12]
+  - @agentpond/core@0.8.3
+  - @agentpond/otel@0.1.9
+
 ## 0.4.0
 
 ### Minor Changes

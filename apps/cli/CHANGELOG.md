@@ -1,5 +1,22 @@
 # agentpond
 
+## 0.11.4
+
+### Patch Changes
+
+- 212ba12: Update vulnerable dependencies in the workspace used to build the CLI and ingestion service, and refresh certificate bundles in the Python examples.
+
+  Preserve the existing ingestion payload for missing usage when parsing with the updated Zod version.
+
+- Updated dependencies [212ba12]
+  - @agentpond/core@0.8.3
+  - @agentpond/duckdb@0.3.15
+  - @agentpond/fastify-ingest@0.3.14
+  - @agentpond/files-sdk@0.4.1
+  - @agentpond/firebase@0.8.1
+  - @agentpond/supabase@0.8.1
+  - @agentpond/vercel@0.7.1
+
 ## 0.11.3
 
 ### Patch Changes
