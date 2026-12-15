@@ -16,6 +16,8 @@ test("packed storage integrations install with Firebase Admin and Storage 8", {
 }, () => {
 	const root = mkdtempSync(join(tmpdir(), "agentpond-packed-storage-"));
 	const repository = process.cwd();
+	// Select the SDK version under test instead of letting npm elect a newer root peer.
+	const filesSdkVersion = "3.1.0";
 	try {
 		for (const name of [
 			"core",
@@ -45,6 +47,7 @@ test("packed storage integrations install with Firebase Admin and Storage 8", {
 				"--no-audit",
 				"--no-fund",
 				...tarballs.map((name) => join(root, name)),
+				`files-sdk@${filesSdkVersion}`,
 				"firebase-admin@14.5.0",
 				"@google-cloud/storage@8.4.0",
 			],
@@ -71,7 +74,7 @@ test("packed storage integrations install with Firebase Admin and Storage 8", {
 		);
 		assert.ok(files.length > 0);
 		for (const [path, entry] of files) {
-			assert.equal(entry.version, "3.1.0", path);
+			assert.equal(entry.version, filesSdkVersion, path);
 		}
 		writeFileSync(
 			join(root, "smoke.mjs"),
